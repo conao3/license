@@ -1,4 +1,8 @@
-# License
+<p align="center"><img src="docs/assets/banner.png" alt="license: The full text of the GNU Affero General Public License, version 3" width="880"></p>
+<p align="center"><strong>The full text of the GNU Affero General Public License, version 3</strong></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/license" alt="License"></a> <a href="https://github.com/conao3/license/stargazers"><img src="https://img.shields.io/github/stars/conao3/license?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#about">About</a> | <a href="#usage">Usage</a> | <a href="#resources">Resources</a> | <a href="#license">License</a></p>
+<h1>license</h1>
 
 A reference repository containing the GNU Affero General Public License v3.0 (AGPL-3.0).
 
