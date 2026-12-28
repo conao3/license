@@ -1,31 +1,37 @@
 <p align="center"><img src="docs/assets/banner.png" alt="license: The full text of the Apache License, Version 2.0" width="880"></p>
 <p align="center"><strong>The full text of the Apache License, Version 2.0</strong></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/license" alt="License"></a> <a href="https://github.com/conao3/license/stargazers"><img src="https://img.shields.io/github/stars/conao3/license?style=flat" alt="GitHub stars"></a></p>
-<p align="center"><a href="#about">About</a> | <a href="#usage">Usage</a> | <a href="#resources">Resources</a> | <a href="#license">License</a></p>
-<h1>license</h1>
+<p align="center"><a href="#quick-start">Quick Start</a> | <a href="#usage">Usage</a> | <a href="#resources">Resources</a> | <a href="#license">License</a></p>
 
-A reference repository containing the Apache License, Version 2.0 (Apache-2.0).
+# license
 
-## About
+Starting a new repository requires copying an unmodified license file and adding consistent headers to source files. This repository stores a clean reference copy of the Apache License, Version 2.0, along with the standard file header boilerplate.
 
-This repository provides the complete text of the Apache License, Version 2.0, for easy reference and inclusion in open source projects.
+## Quick Start
 
-## The Apache-2.0 License
+Download the full `LICENSE` file into your project root:
 
-The Apache-2.0 is a permissive open source license that allows commercial use, modification, distribution, and private use, while providing an express grant of patent rights from contributors to users.
+```sh
+curl -fsSL https://raw.githubusercontent.com/conao3/license/master/LICENSE -o LICENSE
+```
 
-### Key Features
+Verify the downloaded header:
 
-- **Permissive**: Allows commercial use, modification, and distribution under compatible terms
-- **Patent Grant**: Includes explicit patent grants and patent retaliation clauses from contributors
-- **Attribution**: Requires preserving copyright, patent, trademark, and attribution notices
-- **No Warranty**: Provided on an "AS IS" basis without warranties or conditions of any kind
+```sh
+head -n 3 LICENSE
+```
+
+```text
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+```
 
 ## Usage
 
-To apply this license to your project, include the `LICENSE` file in your repository root and optionally add the following boilerplate notice to your source files:
+Add the standard boilerplate notice to source files, replacing the year and copyright owner:
 
-```
+```text
 Copyright [yyyy] [name of copyright owner]
 
 Licensed under the Apache License, Version 2.0 (the "License");
@@ -43,10 +49,9 @@ limitations under the License.
 
 ## Resources
 
-- [Apache License, Version 2.0 Official Page](https://www.apache.org/licenses/LICENSE-2.0)
-- [Choose a License - Apache-2.0](https://choosealicense.com/licenses/apache-2.0/)
-- [Apache-2.0 on SPDX](https://spdx.org/licenses/Apache-2.0.html)
+- [Apache License, Version 2.0 (Official Text)](https://www.apache.org/licenses/LICENSE-2.0)
+- [SPDX License List: Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 
 ## License
 
-This repository is licensed under the [Apache License, Version 2.0](LICENSE).
+This repository is distributed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full text.
